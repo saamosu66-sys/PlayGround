@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Velvet — a game of chemistry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=display" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <main class="shell">
+    <header>
+      <div class="brand"><span class="brand-mark">V</span><span>VELVET</span></div>
+      <button id="soundBtn" class="icon-btn" aria-label="Toggle sound"><span id="soundIcon">♪</span></button>
+    </header>
+
+    <section id="intro" class="screen active">
+      <div class="intro-copy">
+        <p class="eyebrow">A card game for two consenting adults</p>
+        <h1>Read the room.<br><em>Turn up the heat.</em></h1>
+        <p class="lede">Five rounds. Choose how you build tension, trust, and chemistry. Every move is reversible. No pressure. No assumptions.</p>
+        <button class="primary" id="startBtn">Enter the evening <span>→</span></button>
+      </div>
+      <div class="couple-art" aria-label="Stylized couple at a candlelit table">
+        <div class="moon"></div>
+        <div class="table"></div>
+        <div class="person person-left"><div class="head"></div><div class="neck"></div><div class="body"></div></div>
+        <div class="person person-right"><div class="head"></div><div class="neck"></div><div class="body"></div></div>
+        <div class="glass glass-one"><i></i></div><div class="glass glass-two"><i></i></div>
+      </div>
+      <div class="rule-strip"><span>18+</span><p>Consent is the rule of the night.</p><span class="line"></span></div>
+    </section>
+
+    <section id="game" class="screen">
+      <div class="game-top">
+        <button id="quitBtn" class="text-btn">← Back</button>
+        <div class="round-dots" id="roundDots"></div>
+        <span id="roundLabel">Round 1 / 5</span>
+      </div>
+      <div class="meters">
+        <div class="meter"><div class="meter-head"><span>CHEMISTRY</span><b id="chemText">40</b></div><div class="track"><div id="chemBar" class="fill"></div></div></div>
+        <div class="meter"><div class="meter-head"><span>COMFORT</span><b id="comfortText">70</b></div><div class="track"><div id="comfortBar" class="fill"></div></div></div>
+      </div>
+      <div class="prompt-wrap">
+        <p class="eyebrow" id="sceneTag">THE APPROACH</p>
+        <h2 id="prompt">The music changes. One of you has stepped closer.</h2>
+        <p id="subprompt">How do you keep the moment going?</p>
+      </div>
+      <div id="cards" class="cards"></div>
+      <div class="checkin"><span>✓</span><p id="checkText">Your partner can pass at any time.</p></div>
+    </section>
+
+    <section id="result" class="screen">
+      <div class="result-card">
+        <p class="eyebrow">THE NIGHT'S STORY</p>
+        <div class="score-ring"><div><strong id="score">84</strong><span>chemistry</span></div></div>
+        <h2 id="resultTitle">A slow burn.</h2>
+        <p id="resultText">You made room for curiosity without rushing the moment.</p>
+        <div class="result-stats">
+          <div><span>Comfort</span><strong id="finalComfort">70%</strong></div>
+          <div><span>Moves chosen</span><strong id="moveCount">5</strong></div>
+          <div><span>Passes</span><strong id="passCount">1</strong></div>
+        </div>
+        <button id="againBtn" class="primary">Play another night <span>↻</span></button>
+      </div>
+    </section>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
